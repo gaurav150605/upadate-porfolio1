@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Boxicons for social icons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+<!-- Header Section -->
+<div id="header">
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a href="#header">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Projects</a></li>
+        <li><a href="#portfolio">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-text">
+      <p>Professor</p>
+      <h1>Hi, I'm <span>Prof.M.S.Bade</span><br></h1>
+      <h3>(M.E in Computer Engg.)</h3>
+    </div>
+  </div>
+</div>
+
+<!-- About Section -->
+<div id="about">
+  <div class="container">
+    <div class="row">
+      <div class="about-col-1">
+        <img src="profile.jpg" alt="Profile Image" />
+      </div>
+      <div class="about-col-2">
+        <h1 class="sub-title">About Me</h1>
+        <p>I am currently working as a Professor at Jayawantrao Sawant College of Engineering (JSCOE), Pune, affiliated with Savitribai Phule Pune University. </p>
+
+        <div class="tab-titles">
+          <p class="tab-links active-link" onclick="openTab(event, 'skills')">Skills</p>
+          <p class="tab-links" onclick="openTab(event, 'experience')">Experience</p>
+          <p class="tab-links" onclick="openTab(event, 'education')">Qualifications</p>
+        </div>
+
+        <div class="tab-content active-tab" id="skills">
+          <ul>
+            <li><span>Coding</span><br>JAVA, C++</li>
+            <li><span>Web Development</span><br>Web Development</li>
+            <li><span>Data Structure</span><br>DSA</li>
+          </ul>
+        </div>
+
+        <div class="tab-content" id="experience">
+          <ul>
+            <li><span>2025 - Current</span><br>Professor at JSCOE</li>
+            <li><span>2020 -2025</span><br>5.5 Years of Teaching Experience:</li>
+            <li><span>2019-2020</span><br>1.5 Years in Internet Of Things</li>
+          </ul>
+        </div>
+
+        <div class="tab-content" id="education">
+          <ul>
+            <li><span>2018</span><br>M.E In Computer Engineering</li>
+            <li><span>2016</span><br>B.E in Information Technology</li>
+            <li><span>2012</span><br>HSC</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Services / Projects Section -->
+<div id="services">
+  <div class="container">
+    <h1 class="sub-title">Paper Published</h1>
+    <div class="services-list">
+      <div class="service">
+        <h2>International papers published </h2>
+        <p>Facilitating Effective User Navigation by Mining Candidate Links” in IJAIEM</p>
+        
+      </div>
+      <div class="service">
+        <h2>International papers </h2>
+        <p>“Improving website structure by mining candidate links” in IJCA</p>
+        
+      </div>
+      <div class="service">
+        <h2>National level paper published</h2>
+        <p>National level paper presentation on “Design Independent Query Interface”</p>
+       
+      </div>
+    </div>
+  </div>
+</div>
+<br>
+<br>
+<!-- Achievements / Portfolio Section -->
+<div id="portfolio">
+  <div class="container">
+    <h1 class="sub-title">My Achievements</h1>
+    <div class="work-list">
+      <div class="work">
+        <h2>- Best paper Award in cpgconf 2014 </h2>
+        
+      </div>
+      <br>
+      <div class="work">
+        <h2>- Qualified GATE 2012 </h2>
+        
+      </div>
+      <br>
+      <div class="work">
+        <h2>- Awarded certificate of qualification in MTS (Maharashtra Talent Search) examination.</h2>
+      </div>
+      <br>
+      <div class="work">
+        <h2>- First class in graduation and Post graduation.</h2>
+      </div>
+      <br>
+      <div class="work">
+        <h2>- Recipient of Junior Research Scholarship </h2>
+        <br>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Section -->
+<div id="contact">
+  <div class="container">
+    <div class="row">
+      <div class="contact-left">
+        <h1 class="sub-title">Contact Me</h1>
+        <p>Email: contact@example.com</p>
+        <p>Phone: 0123456789</p>
+        <div class="social-icons">
+          <a href="#"><i class='bx bxl-facebook'></i></a>
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+          <a href="#"><i class='bx bxl-twitter'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        <a href="images/MinalPowar_CV_updated.pdf" download class="btn btn2">Download CV</a>
+      </div>
+      <div class="contact-right">
+        <form>
+          <input type="text" name="Name" placeholder="Your Name" required>
+          <input type="email" name="Email" placeholder="Your Email" required>
+          <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+          <button type="submit" class="btn btn2">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Script for tabs -->
+<script>
+  var tablinks = document.getElementsByClassName("tab-links");
+  var tabcontents = document.getElementsByClassName("tab-content");
+
+  function openTab(event, tabname) {
+    for (var tablink of tablinks) {
+      tablink.classList.remove("active-link");
+    }
+    for (var tabcontent of tabcontents) {
+      tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+  }
+</script>
+
+</body>
+</html>
